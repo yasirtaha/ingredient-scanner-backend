@@ -1,0 +1,30 @@
+{
+  "name": "ingredient-scanner-backend",
+  "version": "1.0.0",
+  "description": "Backend API for Ingredient Scanner iOS app",
+  "main": "backend-api.js",
+  "scripts": {
+    "start": "node backend-api.js",
+    "dev": "nodemon backend-api.js"
+  },
+  "keywords": [
+    "ingredient",
+    "scanner",
+    "health",
+    "api"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "axios": "^1.6.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
